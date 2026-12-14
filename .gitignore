@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+release/
+fastly_scanner_settings.json
+FastlyResult-*.txt
+FastlyLinks-*.txt
+fastly_results.txt
+xray
+xray.exe
